@@ -1,0 +1,32 @@
+{
+  "model": "google/siglip2-so400m-patch16-naflex",
+  "interface_test": {
+    "revision": "cc24074f717b612951c2dead130904ab9b65a81e",
+    "max_num_patches": 256,
+    "max_length": 64,
+    "text_attention_mask": false,
+    "pixel_attention_mask": true
+  },
+  "input_dim": 1152,
+  "hidden_dim": 4608,
+  "heads": {
+    "64": {
+      "filename": "siglip2-projector-64.safetensors",
+      "role": "width study",
+      "bytes": 22727712,
+      "sha256": "566d8e467ca0f763ef8caf08bbd5d8d4260076552228c90208df481d05714e81"
+    },
+    "128": {
+      "filename": "siglip2-projector-128.safetensors",
+      "role": "LucidLyra",
+      "bytes": 24202784,
+      "sha256": "f57bd6141ae2fae163f8a3545680e77872a50f55ad722784d97388118a9dfcdf"
+    },
+    "256": {
+      "filename": "siglip2-projector-256.safetensors",
+      "role": "width study",
+      "bytes": 27152936,
+      "sha256": "05bb924de15f663e15d55ab0bf43885c0e4659f76641ac0f8b404098f3ef1cae"
+    }
+  }
+}
